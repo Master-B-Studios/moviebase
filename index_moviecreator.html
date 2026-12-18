@@ -114,7 +114,7 @@
     catch(err) {document.getElementById('inputPlot').innerHTML = '<h3>Fehler</h3><p>' + err.message + '</p>';console.error(err);}
   }
 
-  function loadTableData(data) {const movieCounter = data.length + 1;document.getElementById('inputNumber').innerHTML = String(parseInt(movieCounter)).padStart(4, '0');}
+  function loadTableData(data) {const movieCounter = data.length + 2;document.getElementById('inputNumber').innerHTML = String(parseInt(movieCounter)).padStart(4, '0');}
 
   let fsk = '0';
   function inputFSK(obj) {
