@@ -21052,5 +21052,16 @@
         "folder": "1915",
         "filename": "Shang-Chi And The Legend Of The Ten Rings",
         "poster": "movies/1915/Shang-Chi And The Legend Of The Ten Rings-poster.jpg"
+    },
+    {
+        "id": "1916",
+        "title": "Kraken - Erwachen Der Tiefe",
+        "plot": "Eine Meeresbiologin untersucht eine Fischfarm, als mehrere Teenager unter mysteriösen Umständen ums Leben kommen. Ungewöhnliche Ereignisse lassen vermuten, dass in den Tiefen des Fjords ein riesiges, vielarmiges Wesen lauert. Auf der Suche nach Antworten geht sie der Frage nach, ob sich in Norwegens tiefstem Fjord tatsächlich ein legendäres Monster verbirgt.",
+        "runtime": "100",
+        "mpaa": "FSK-16",
+        "year": "2026",
+        "folder": "1916",
+        "filename": "Kraken - Erwachen Der Tiefe",
+        "poster": "movies/1916/Kraken - Erwachen Der Tiefe-poster.jpg"
     }
 ]
